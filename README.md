@@ -16,6 +16,14 @@ I build houses for a living, and I build and run the software my business runs o
 - **Custom MCP bridges:** CourtListener for case law and TaxCite for the tax code and regulations.
 - **Wall-display kiosk:** a dashboard screen with a now-playing bar and a Grok voice transcript overlay.
 
+## Open source and contributions
+
+- **[sage50-gl-viewer](https://github.com/joshidell/sage50-gl-viewer):** a read-only viewer for old Sage 50 Quantum books, built after switching accounting software left about 15 years of data unreadable.
+- **[homekit-mdns-relay](https://github.com/joshidell/homekit-mdns-relay):** a small relay that lets iPhones find HomeKit accessories running inside a Docker container, like Home Assistant's HomeKit Bridge, without host networking.
+- **[firefox-trackpad-overlay](https://github.com/joshidell/firefox-trackpad-overlay):** a phone trackpad overlay for the Firefox-in-Docker web page, so an iPhone can drive a remote Firefox like a laptop.
+- **[private-crawl4ai-mcp](https://github.com/joshidell/private-crawl4ai-mcp):** an MCP server for a self-hosted Crawl4AI scraper behind its own VPN. On the Node.js releases page, raw HTML was 110,052 tokens and markdown was 3,082, 97% fewer. A reply on X suggested that benchmark, and the [fix making plain markdown the default](https://github.com/joshidell/private-crawl4ai-mcp/commit/14ee495798af25ed9f118b347d8b7c0a8bee18ec) was merged the same evening.
+- **SlowBooks Pro, upstream:** a merged fix that lets report windows scroll to the last row ([PR #1338](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/pull/1338)), and an open PR for a Profit & Loss with a column per week ([PR #1342](https://github.com/VonHoltenCodes/SlowBooks-Pro-2026/pull/1342)).
+
 ## Websites maintained
 
 - **[idellconstruction.com](https://idellconstruction.com):** the company site on WordPress, with a staging copy for review and a contact form that feeds HubSpot.
